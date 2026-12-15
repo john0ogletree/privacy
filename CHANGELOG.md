@@ -4,6 +4,10 @@ Notable changes to privacy.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-15
 
+### 18:38 UTC
+
+- Load the renamed shared stylesheet, `kernel.css`, and bump the page cache to v3.
+
 ### 16:58 UTC
 
 - Shrink the heading, text, page padding and policy box padding below 300 px.
