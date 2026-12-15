@@ -18,9 +18,10 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src https://css.jao.life 'unsafe-inline'; img-src data:; script-src 'sha256-G7wrk1EMYhfZoVuIDWS+EoyCvNHIlrA3Jwhs5Wrs9mE=' 'sha256-HBZT28VOtei1bge9FwK8Ac+pVs/EJC5nTri4g4kA0dk=' https://banner.jao.life https://tip.jao.life; worker-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src https://css.jao.life 'unsafe-inline'; img-src data:; script-src 'sha256-G7wrk1EMYhfZoVuIDWS+EoyCvNHIlrA3Jwhs5Wrs9mE=' 'sha256-HBZT28VOtei1bge9FwK8Ac+pVs/EJC5nTri4g4kA0dk=' https://banner.jao.life https://tip.jao.life https://data.jao.life; worker-src 'self'; connect-src 'self' https://data.jao.life; base-uri 'none'; form-action 'none'">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111111'/%3E%3Ctext x='16' y='23' font-family='sans-serif' font-size='17' font-weight='600' fill='%23fff' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://css.jao.life/global.css">
+<script src="https://data.jao.life/site.js" defer></script>
 </head>
 <body class="page-privacy m-0 min-h-1 bg-bg text-text font-sans text-23 leading-7 font-smooth-1 wrap-1 pb-1">
 <main class="max-w-4 m-3 p-14">
@@ -29,13 +30,13 @@
     <p class="lede m-4 text-muted max-w-5">How I handle data on jao.life and its sites.</p>
     <p class="lede m-4 text-muted max-w-5">Last updated: 15 December 2026.</p>
     <p class="pledge m-5 p-15 bg-surface border-1 border-l-1 rounded-2 text-25 text-muted"><b class="text-text font-semibold">Short version:</b> these sites set no cookies, use no analytics and run no trackers. I do not sell or share data about you.</p>
-    <p class="pledge m-5 p-15 bg-surface border-1 border-l-1 rounded-2 text-25 text-muted"><b class="text-text font-semibold">Email note:</b> jo783750@gmail.com is a temporary address. I will use it until my own email service is back online.</p>
+    <p class="pledge m-5 p-15 bg-surface border-1 border-l-1 rounded-2 text-25 text-muted" data-site-email-note-box hidden><b class="text-text font-semibold">Email note:</b> <span data-site-email-note></span></p>
   </header>
 
   <section class="mt-7 pt-2 border-t-1" aria-labelledby="covers">
     <h2 id="covers" class="m-9 text-26 font-semibold">What this policy covers</h2>
-    <p class="m-10">This policy covers <a class="text-text underline-offset-1 decoration-line hover-decoration-currentcolor focus-visible-outline-3 focus-visible-outline-offset-3 focus-visible-rounded-7" href="https://jao.life/">jao.life</a> and its sites, including <a class="text-text underline-offset-1 decoration-line hover-decoration-currentcolor focus-visible-outline-3 focus-visible-outline-offset-3 focus-visible-rounded-7" href="https://check.jao.life/">check.jao.life</a>, <a class="text-text underline-offset-1 decoration-line hover-decoration-currentcolor focus-visible-outline-3 focus-visible-outline-offset-3 focus-visible-rounded-7" href="https://resume.jao.life/">resume.jao.life</a> and privacy.jao.life. It also covers the files these sites load from my own domains: css.jao.life, banner.jao.life, tip.jao.life and media.jao.life.</p>
-    <p class="m-10">The sites are run by John Ogletree. You can write to me at <a class="text-text underline-offset-1 decoration-line hover-decoration-currentcolor focus-visible-outline-3 focus-visible-outline-offset-3 focus-visible-rounded-7" href="mailto:jo783750@gmail.com">jo783750@gmail.com</a>.</p>
+    <p class="m-10">This policy covers <a class="text-text underline-offset-1 decoration-line hover-decoration-currentcolor focus-visible-outline-3 focus-visible-outline-offset-3 focus-visible-rounded-7" href="https://jao.life/">jao.life</a> and its sites, including <a class="text-text underline-offset-1 decoration-line hover-decoration-currentcolor focus-visible-outline-3 focus-visible-outline-offset-3 focus-visible-rounded-7" href="https://check.jao.life/">check.jao.life</a>, <a class="text-text underline-offset-1 decoration-line hover-decoration-currentcolor focus-visible-outline-3 focus-visible-outline-offset-3 focus-visible-rounded-7" href="https://resume.jao.life/">resume.jao.life</a> and privacy.jao.life. It also covers the files these sites load from my own domains: css.jao.life, banner.jao.life, tip.jao.life, data.jao.life and media.jao.life.</p>
+    <p class="m-10">The sites are run by John Ogletree. You can write to me at <a class="text-text underline-offset-1 decoration-line hover-decoration-currentcolor focus-visible-outline-3 focus-visible-outline-offset-3 focus-visible-rounded-7" data-site-email>my email address</a>.</p>
   </section>
 
   <section class="mt-7 pt-2 border-t-1" aria-labelledby="collect">
@@ -49,14 +50,14 @@
     <h2 id="check" class="m-9 text-26 font-semibold">Files and picture links on check.jao.life</h2>
     <p class="m-10">When you drop or choose a file, your browser reads it on your device. The file is not uploaded or sent to me. A marked copy is made on your device and goes to your downloads.</p>
     <p class="m-10">If you enter a picture link, your browser fetches that link from the server you named. That request goes from your browser to that server with no cookies and no referrer from this site. That server can see your IP address and browser details, as any web request can. I do not receive the file or the link.</p>
-    <p class="m-10">The check rules need no network. A service worker keeps the page and its stylesheet in your browser, so the page opens offline.</p>
+    <p class="m-10">The check rules need no network. A service worker keeps the page, its stylesheet and its shared data files in your browser, so the page opens offline.</p>
   </section>
 
   <section class="mt-7 pt-2 border-t-1" aria-labelledby="storage">
     <h2 id="storage" class="m-9 text-26 font-semibold">Local storage and offline files</h2>
     <p class="m-10">The banner can save a hide choice in your browser's local storage under the name <code>jao-eas-hidden</code>. A service worker clears that choice on your next visit, so the banner shows again.</p>
-    <p class="m-10">My service workers also keep a copy of each page and the shared stylesheet on your device so the pages open with no network. This storage stays on your device. You can clear it in your browser settings.</p>
-    <p class="m-10">The banner and tip scripts come from my own domains, banner.jao.life and tip.jao.life. The tip script loads only when you tap the tip card.</p>
+    <p class="m-10">My service workers also keep a copy of each page, the shared stylesheet and the shared data files on your device so the pages open with no network. This storage stays on your device. You can clear it in your browser settings.</p>
+    <p class="m-10">The banner, shared data and tip scripts come from my own domains, banner.jao.life, data.jao.life and tip.jao.life. The data script supplies the email address, email note and footer links. The tip script loads only when you tap the tip card.</p>
   </section>
 
   <section class="mt-7 pt-2 border-t-1" aria-labelledby="tips">
@@ -77,8 +78,8 @@
 
   <section class="mt-7 pt-2 border-t-1" aria-labelledby="choices">
     <h2 id="choices" class="m-9 text-26 font-semibold">Your choices</h2>
-    <p class="m-10">You can clear local storage, cached pages and service workers in your browser settings. If you block scripts, the pages still show their text, but the banner, tip dialog and offline cache will not work.</p>
-    <p class="m-10">To ask what data I hold from an email, or to ask me to delete it, write to <a class="text-text underline-offset-1 decoration-line hover-decoration-currentcolor focus-visible-outline-3 focus-visible-outline-offset-3 focus-visible-rounded-7" href="mailto:jo783750@gmail.com">jo783750@gmail.com</a>.</p>
+    <p class="m-10">You can clear local storage, cached pages and service workers in your browser settings. If you block scripts, the pages still show their main text. The shared email address, email note and footer links do not appear, and the banner, tip dialog and offline cache will not work.</p>
+    <p class="m-10">To ask what data I hold from an email, or to ask me to delete it, write to <a class="text-text underline-offset-1 decoration-line hover-decoration-currentcolor focus-visible-outline-3 focus-visible-outline-offset-3 focus-visible-rounded-7" data-site-email>my email address</a>.</p>
   </section>
 
   <section class="mt-7 pt-2 border-t-1" aria-labelledby="changes">
@@ -88,7 +89,7 @@
 
   <footer class="mt-7 pt-2 border-t-1 text-muted text-27">
     <p class="m-9">Privacy policy for <a class="text-text underline-offset-1 decoration-line hover-decoration-currentcolor focus-visible-outline-3 focus-visible-outline-offset-3 focus-visible-rounded-7" href="https://jao.life/">jao.life</a> and its sites.</p>
-    <p class="m-9">Questions? Write to <a class="text-text underline-offset-1 decoration-line hover-decoration-currentcolor focus-visible-outline-3 focus-visible-outline-offset-3 focus-visible-rounded-7" href="mailto:jo783750@gmail.com">jo783750@gmail.com</a>.</p>
+    <p class="m-9">Questions? Write to <a class="text-text underline-offset-1 decoration-line hover-decoration-currentcolor focus-visible-outline-3 focus-visible-outline-offset-3 focus-visible-rounded-7" data-site-email>my email address</a>.</p>
   </footer>
 </main>
 

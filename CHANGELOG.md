@@ -4,6 +4,11 @@ Notable changes to privacy.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-15
 
+### 10:08 UTC
+
+- Load the email address and the temporary email note from the shared data file at data.jao.life.
+- Describe the shared data file in the policy, allow data.jao.life in the content security policy and keep the shared data files for offline use in the service worker.
+
 ### 09:59 UTC
 
 - Add a note that the contact email address is temporary until my own email service is back online.
