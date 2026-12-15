@@ -4,6 +4,11 @@ Notable changes to privacy.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-15
 
+### 19:19 UTC
+
+- Add the check and resume repos as git submodules at `check/` and `resume/`.
+- Note the submodules in the README.
+
 ### 19:06 UTC
 
 - Add a workflow that moves this repo's submodule pointer in the root repo as soon as `main` changes.
