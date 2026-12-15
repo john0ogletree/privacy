@@ -4,6 +4,11 @@ Notable changes to privacy.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-15
 
+### 16:58 UTC
+
+- Shrink the heading, text, page padding and policy box padding below 300 px.
+- Add a README screen sizes note.
+
 ### 10:08 UTC
 
 - Load the email address and the temporary email note from the shared data file at data.jao.life.

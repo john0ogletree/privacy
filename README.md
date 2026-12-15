@@ -16,6 +16,10 @@ It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark
 - The tip dialog opens payment providers on their own sites. I do not receive card or bank details.
 - GitHub Pages hosts the files and handles its own server logs under GitHub's privacy statement.
 
+## Screen sizes
+
+The page reads from a 200 px watch to a wide TV. Below 300 px the heading, text and padding shrink, and the policy boxes get less padding.
+
 ## Files
 
 `index.html`, `sw.js` and `CNAME`. The cache is named `privacy-page-v2`; change that name when the page changes in a way the old copy must not keep.
