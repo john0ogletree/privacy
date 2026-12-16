@@ -2,6 +2,12 @@
 
 Notable changes to privacy.jao.life. Dates and times are UTC, newest first.
 
+## 2026-12-16
+
+### 00:32 UTC
+
+- Add a workflow that moves this repo's pointers in `check` and `resume` when `main` changes, and note it in the README.
+
 ## 2026-12-15
 
 ### 19:19 UTC
