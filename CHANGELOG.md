@@ -4,6 +4,13 @@ Notable changes to privacy.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-16
 
+### 19:00 UTC
+
+- Show a share card from `media.jao.life/privacy/og.png` when the page is shared.
+- Add the Open Graph and Twitter image tags and use the large Twitter card.
+- Add the share card to the README.
+- Bump the page cache to v4.
+
 ### 00:32 UTC
 
 - Add a workflow that moves this repo's pointers in `check` and `resume` when `main` changes, and note it in the README.
