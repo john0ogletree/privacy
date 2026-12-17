@@ -4,6 +4,11 @@ Notable changes to privacy.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-17
 
+### 20:49 UTC
+
+- Say that optional public database links on scam.jao.life include the checked value only when you choose to open them.
+- Bump the page cache to v9.
+
 ### 19:55 UTC
 
 - Cover `scam.jao.life` in the policy and say that phone numbers and email addresses on it stay in the browser.
