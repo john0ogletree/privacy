@@ -4,7 +4,7 @@ The privacy policy for [jao.life](https://jao.life) and its sites, at [privacy.j
 
 ## What this is
 
-Two page files: `index.html` and `sw.js`. Its styles come from the shared stylesheet at `css.jao.life`. The page loads the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it. A small service worker keeps the page and its stylesheet in the browser, so the page also opens with no network, and clears the banner's saved hide choice so the strip shows again on each visit. The tab icon and share card are in the `media` repo, served at `media.jao.life`, at `privacy/favicon.svg` and `privacy/og.png`.
+Three files: `index.html`, `sw.js` and `manifest.webmanifest`. Its styles come from the shared stylesheet at `css.jao.life`. The page loads the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it. A small service worker keeps the page and its stylesheet in the browser, so the page also opens with no network, and clears the banner's saved hide choice so the strip shows again on each visit. The tab icon, app icons and share card are in the `media` repo, served at `media.jao.life`, at `privacy/favicon.svg`, `privacy/icon-192.png`, `privacy/icon-512.png`, `privacy/apple-touch-icon.png` and `privacy/og.png`. A web manifest lets a visitor add the policy to a phone home screen and open it full screen.
 
 It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark setting of the device, and has no analytics, no cookies and no tracking.
 
@@ -29,4 +29,4 @@ This is `privacy/og.png` in the `media` repo, 1200 × 630. It is the image that 
 
 ## Files
 
-`index.html`, `sw.js` and `CNAME`. The cache is named `privacy-page-v16`; change that name when the page changes in a way the old copy must not keep.
+`index.html`, `sw.js`, `manifest.webmanifest` and `CNAME`. The cache is named `privacy-page-v17`; change that name when the page changes in a way the old copy must not keep.

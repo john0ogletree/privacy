@@ -1,0 +1,24 @@
+{
+  "name": "Privacy Policy — jao.life",
+  "short_name": "Privacy",
+  "description": "Privacy policy for jao.life and its sites: no cookies, no analytics, no tracking.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    {
+      "src": "https://media.jao.life/privacy/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://media.jao.life/privacy/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
