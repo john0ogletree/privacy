@@ -4,6 +4,11 @@ Notable changes to privacy.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-17
 
+### 23:13 UTC
+
+- Cover `midnight.jao.life` in the sites list of the policy.
+- Bump the page cache to v15.
+
 ### 22:28 UTC
 
 - Remove the scam.jao.life section and its entry in the sites list for now.

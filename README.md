@@ -28,4 +28,4 @@ This is `privacy/og.png` in the `media` repo, 1200 × 630. It is the image that 
 
 ## Files
 
-`index.html`, `sw.js` and `CNAME`. The cache is named `privacy-page-v14`; change that name when the page changes in a way the old copy must not keep.
+`index.html`, `sw.js` and `CNAME`. The cache is named `privacy-page-v15`; change that name when the page changes in a way the old copy must not keep.
