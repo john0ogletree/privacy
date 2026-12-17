@@ -4,6 +4,11 @@ Notable changes to privacy.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-17
 
+### 20:55 UTC
+
+- Add that reporting links to the FTC and FBI IC3 on scam.jao.life do not include the checked value.
+- Bump the page cache to v10.
+
 ### 20:49 UTC
 
 - Say that optional public database links on scam.jao.life include the checked value only when you choose to open them.
