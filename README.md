@@ -12,7 +12,7 @@ It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark
 
 - The sites set no cookies, use no analytics and run no trackers.
 - Files and picture links on check.jao.life are handled in the browser. They are not uploaded to me.
-- Phone numbers and email addresses on scam.jao.life stay in the browser for the local check. They are not sent, saved or logged. Optional database links include the value only when you choose to open them. Reporting links to official sites in the US, UK and Canada do not include the value.
+- Phone numbers and email addresses on scam.jao.life stay in the browser for the local check. They are not sent, saved or logged. Optional database links include the value only when you choose to open them. Reporting links to official sites in the US, UK, Canada and Australia do not include the value.
 - The banner can save a hide choice in local storage, and service workers keep copies of pages and the shared stylesheet for offline use.
 - The tip dialog opens payment providers on their own sites. I do not receive card or bank details.
 - GitHub Pages hosts the files and handles its own server logs under GitHub's privacy statement.
@@ -29,4 +29,4 @@ This is `privacy/og.png` in the `media` repo, 1200 × 630. It is the image that 
 
 ## Files
 
-`index.html`, `sw.js` and `CNAME`. The cache is named `privacy-page-v11`; change that name when the page changes in a way the old copy must not keep.
+`index.html`, `sw.js` and `CNAME`. The cache is named `privacy-page-v12`; change that name when the page changes in a way the old copy must not keep.
