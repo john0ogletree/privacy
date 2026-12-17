@@ -4,6 +4,10 @@ Notable changes to privacy.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-17
 
+### 23:42 UTC
+
+- Add phone and desktop screenshots to the web manifest, so the install prompt shows a preview of the policy.
+
 ### 23:34 UTC
 
 - Add a web manifest and app icons, so the policy can be added to a phone home screen and open full screen.
