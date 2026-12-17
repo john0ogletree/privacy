@@ -4,6 +4,10 @@ Notable changes to privacy.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-17
 
+### 23:24 UTC
+
+- Note the covered sites list, including `calc.jao.life` and `midnight.jao.life`, in the README.
+
 ### 23:14 UTC
 
 - Cover `calc.jao.life` in the sites list of the policy.

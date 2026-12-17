@@ -10,6 +10,7 @@ It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark
 
 ## What the policy says
 
+- The policy covers jao.life and its sites: calc.jao.life, check.jao.life, resume.jao.life, midnight.jao.life and privacy.jao.life.
 - The sites set no cookies, use no analytics and run no trackers.
 - Files and picture links on check.jao.life are handled in the browser. They are not uploaded to me.
 - The banner can save a hide choice in local storage, and service workers keep copies of pages and the shared stylesheet for offline use.
