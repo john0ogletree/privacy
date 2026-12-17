@@ -4,6 +4,12 @@ Notable changes to privacy.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-17
 
+### 19:55 UTC
+
+- Cover `scam.jao.life` in the policy and say that phone numbers and email addresses on it stay in the browser.
+- Add the scam checker to the sites list and the README.
+- Bump the page cache to v8.
+
 ### 19:40 UTC
 
 - Load the tab icon from `media.jao.life/privacy/favicon.svg` instead of an inline data URL.
