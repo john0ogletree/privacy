@@ -4,6 +4,11 @@ Notable changes to privacy.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-17
 
+### 22:28 UTC
+
+- Remove the scam.jao.life section and its entry in the sites list for now.
+- Bump the page cache to v14.
+
 ### 22:05 UTC
 
 - Say that the source alert link on scam.jao.life, shown for a local list match, does not include the checked value.
