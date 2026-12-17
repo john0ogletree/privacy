@@ -1,7 +1,7 @@
 // Keeps the privacy page itself so it opens with no network.
 // The page has no tracking scripts; its styles and banner come from my own domains.
 
-const CACHE = 'privacy-page-v4';
+const CACHE = 'privacy-page-v5';
 const CSS = 'https://css.jao.life/kernel.css';
 const DATA_SCRIPT = 'https://data.jao.life/site.js';
 const DATA_JSON = 'https://data.jao.life/site.json';

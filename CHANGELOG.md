@@ -4,6 +4,12 @@ Notable changes to privacy.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-17
 
+### 18:32 UTC
+
+- Add the global footer from data.jao.life and remove the local footer.
+- Update the policy text to name the global footer and change the last updated date to 17 December 2026.
+- Bump the page cache to v5.
+
 ### 18:10 UTC
 
 - Remove the check and resume submodules and the workflows that moved their pointers.

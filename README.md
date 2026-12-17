@@ -4,7 +4,7 @@ The privacy policy for [jao.life](https://jao.life) and its sites, at [privacy.j
 
 ## What this is
 
-Two page files: `index.html` and `sw.js`. Its styles come from the shared stylesheet at `css.jao.life`. It also loads the shared data script at `data.jao.life`, which fills the email links and the temporary email note, the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it. A small service worker keeps the page, its stylesheet and the shared data files in the browser, so the page also opens with no network, and clears the banner's saved hide choice so the strip shows again on each visit. The share card is in the `media` repo, served at `media.jao.life`, at `privacy/og.png`.
+Two page files: `index.html` and `sw.js`. Its styles come from the shared stylesheet at `css.jao.life`. It also loads the shared data script at `data.jao.life`, which fills the email links and the temporary email note, and adds the global footer. The page also loads the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it. A small service worker keeps the page, its stylesheet and the shared data files in the browser, so the page also opens with no network, and clears the banner's saved hide choice so the strip shows again on each visit. The share card is in the `media` repo, served at `media.jao.life`, at `privacy/og.png`.
 
 It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark setting of the device, and has no analytics, no cookies and no tracking.
 
@@ -28,4 +28,4 @@ This is `privacy/og.png` in the `media` repo, 1200 × 630. It is the image that 
 
 ## Files
 
-`index.html`, `sw.js` and `CNAME`. The cache is named `privacy-page-v4`; change that name when the page changes in a way the old copy must not keep.
+`index.html`, `sw.js` and `CNAME`. The cache is named `privacy-page-v5`; change that name when the page changes in a way the old copy must not keep.
