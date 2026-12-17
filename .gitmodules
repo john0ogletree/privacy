@@ -1,8 +1,0 @@
-[submodule "check"]
-	path = check
-	url = https://github.com/john0ogletree/check.git
-	branch = main
-[submodule "resume"]
-	path = resume
-	url = https://github.com/john0ogletree/resume.git
-	branch = main
