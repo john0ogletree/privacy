@@ -4,6 +4,11 @@ Notable changes to privacy.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-18
 
+### 07:11 UTC
+
+- Remove Patreon from the list of sites the policy names.
+- Bump the page cache to v19.
+
 ### 01:55 UTC
 
 - Add a small ICO favicon fallback for old browsers, bookmarks and crawlers.
