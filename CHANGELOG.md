@@ -4,6 +4,10 @@ Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-19
 
+### 21:49 ET
+
+- Go back to one global utility-first stylesheet. Remove the local `page.css` file, put the page colours and print rules in `css.jao.life/kernel.css` as utility classes, and load only the shared stylesheet. Remove the page's own stylesheet from the content security policy and the service worker cache. Update the policy text to say service workers keep the page and the shared stylesheet only. Bump the cache to `privacy-page-v22`.
+
 ### 21:07 ET
 
 - Update the policy text so it says service workers keep each page's own stylesheet too, not only the shared stylesheet. Bump the page cache to `privacy-page-v21`.

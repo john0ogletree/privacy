@@ -4,7 +4,7 @@ The privacy policy for [jao.life](https://jao.life) and its sites, at [privacy.j
 
 ## What this is
 
-Four files: `index.html`, `page.css`, `sw.js` and `manifest.webmanifest`. Its styles come from the shared stylesheet at `css.jao.life`, plus its own `page.css` for the page colours and print rules (`.page-privacy`). The page loads the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it. A small service worker keeps the page and its stylesheets in the browser, so the page also opens with no network, and clears the banner's saved hide choice so the strip shows again on each visit. The tab icon, app icons and share card are in the `media` repo, served at `media.jao.life`, at `privacy/favicon.svg`, `privacy/icon-192.png`, `privacy/icon-512.png`, `privacy/apple-touch-icon.png` and `privacy/og.png`. The SVG tab icon follows the light or dark setting of the device; the app icons stay black on white. A web manifest lets a visitor add the policy to a phone home screen and open it full screen, with a preview of the policy in the install prompt.
+Three files: `index.html`, `sw.js` and `manifest.webmanifest`. Its styles come from the shared stylesheet at `css.jao.life`, with the page colours and print rules (`.page-privacy`) as utility classes on the page elements. The page loads the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it. A small service worker keeps the page and the shared stylesheet in the browser, so the page also opens with no network, and clears the banner's saved hide choice so the strip shows again on each visit. The tab icon, app icons and share card are in the `media` repo, served at `media.jao.life`, at `privacy/favicon.svg`, `privacy/icon-192.png`, `privacy/icon-512.png`, `privacy/apple-touch-icon.png` and `privacy/og.png`. The SVG tab icon follows the light or dark setting of the device; the app icons stay black on white. A web manifest lets a visitor add the policy to a phone home screen and open it full screen, with a preview of the policy in the install prompt.
 
 It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark setting of the device, and has no analytics, no cookies and no tracking.
 
@@ -13,7 +13,7 @@ It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark
 - The policy covers jao.life and its sites: calc.jao.life, check.jao.life, resume.jao.life, midnight.jao.life and privacy.jao.life.
 - The sites set no cookies, use no analytics and run no trackers.
 - Files and picture links on check.jao.life are handled in the browser. They are not uploaded to me.
-- The banner can save a hide choice in local storage, and service workers keep copies of pages, the shared stylesheet and each page's own stylesheet for offline use.
+- The banner can save a hide choice in local storage, and service workers keep copies of pages and the shared stylesheet for offline use.
 - The tip dialog opens payment providers on their own sites. I do not receive card or bank details.
 - GitHub Pages hosts the files and handles its own server logs under GitHub's privacy statement.
 
@@ -29,4 +29,4 @@ This is `privacy/og.png` in the `media` repo, 1200 × 630. It is the image that 
 
 ## Files
 
-`index.html`, `page.css`, `sw.js`, `manifest.webmanifest` and `CNAME`. `page.css` holds the page colours and print rules (`.page-privacy`). The cache is named `privacy-page-v21`; change that name when the page changes in a way the old copy must not keep.
+`index.html`, `sw.js`, `manifest.webmanifest` and `CNAME`. The page colours and print rules (`.page-privacy`) are utility classes in `kernel.css`. The cache is named `privacy-page-v22`; change that name when the page changes in a way the old copy must not keep.

@@ -23,15 +23,14 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' https://css.jao.life 'unsafe-inline'; img-src data: https://media.jao.life; script-src 'sha256-G7wrk1EMYhfZoVuIDWS+EoyCvNHIlrA3Jwhs5Wrs9mE=' 'sha256-HBZT28VOtei1bge9FwK8Ac+pVs/EJC5nTri4g4kA0dk=' https://banner.jao.life https://tip.jao.life; worker-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src https://css.jao.life 'unsafe-inline'; img-src data: https://media.jao.life; script-src 'sha256-G7wrk1EMYhfZoVuIDWS+EoyCvNHIlrA3Jwhs5Wrs9mE=' 'sha256-HBZT28VOtei1bge9FwK8Ac+pVs/EJC5nTri4g4kA0dk=' https://banner.jao.life https://tip.jao.life; worker-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="https://media.jao.life/privacy/apple-touch-icon.png">
 <link rel="icon" href="https://media.jao.life/privacy/favicon.ico" sizes="32x32">
 <link rel="icon" type="image/svg+xml" href="https://media.jao.life/privacy/favicon.svg" sizes="any">
 <link rel="stylesheet" href="https://css.jao.life/kernel.css">
-<link rel="stylesheet" href="./page.css">
 </head>
-<body class="page-privacy m-0 min-h-1 bg-bg text-text font-sans text-23 leading-7 font-smooth-1 wrap-1 maxw300-text-23 pb-1">
+<body class="page-privacy m-0 min-h-1 bg-bg text-text font-sans text-23 leading-7 font-smooth-1 wrap-1 maxw300-text-23 pb-1 print-pb-0">
 <main class="max-w-4 m-3 p-14">
   <header class="mb-6">
     <h1 class="m-0 text-24 maxw300-text-24 tracking-1 leading-6">Privacy <span class="text-accent">Policy</span></h1>
@@ -58,13 +57,13 @@
     <h2 id="check" class="m-9 text-26 font-semibold">Files and picture links on check.jao.life</h2>
     <p class="m-10">When you drop or choose a file, your browser reads it on your device. The file is not uploaded or sent to me. A marked copy is made on your device and goes to your downloads.</p>
     <p class="m-10">If you enter a picture link, your browser fetches that link from the server you named. That request goes from your browser to that server with no cookies and no referrer from this site. That server can see your IP address and browser details, as any web request can. I do not receive the file or the link.</p>
-    <p class="m-10">The check rules need no network. A service worker keeps the page and its stylesheets in your browser, so the page opens offline.</p>
+    <p class="m-10">The check rules need no network. A service worker keeps the page and the shared stylesheet in your browser, so the page opens offline.</p>
   </section>
 
   <section class="mt-7 pt-2 border-t-1" aria-labelledby="storage">
     <h2 id="storage" class="m-9 text-26 font-semibold">Local storage and offline files</h2>
     <p class="m-10">The banner can save a hide choice in your browser's local storage under the name <code>jao-eas-hidden</code>. A service worker clears that choice on your next visit, so the banner shows again.</p>
-    <p class="m-10">My service workers also keep a copy of each page, the shared stylesheet and the page's own stylesheet on your device so the pages open with no network. This storage stays on your device. You can clear it in your browser settings.</p>
+    <p class="m-10">My service workers also keep a copy of each page and the shared stylesheet on your device so the pages open with no network. This storage stays on your device. You can clear it in your browser settings.</p>
     <p class="m-10">The banner and tip scripts come from my own domains, banner.jao.life and tip.jao.life. The tip script loads only when you tap the tip card.</p>
   </section>
 
