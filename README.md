@@ -13,7 +13,7 @@ It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark
 - The policy covers jao.life and its sites: calc.jao.life, check.jao.life, resume.jao.life, midnight.jao.life and privacy.jao.life.
 - The sites set no cookies, use no analytics and run no trackers.
 - Files and picture links on check.jao.life are handled in the browser. They are not uploaded to me.
-- The banner can save a hide choice in local storage, and service workers keep copies of pages and the shared stylesheet for offline use.
+- The banner can save a hide choice in local storage, and service workers keep copies of pages, the shared stylesheet and each page's own stylesheet for offline use.
 - The tip dialog opens payment providers on their own sites. I do not receive card or bank details.
 - GitHub Pages hosts the files and handles its own server logs under GitHub's privacy statement.
 
@@ -29,4 +29,4 @@ This is `privacy/og.png` in the `media` repo, 1200 × 630. It is the image that 
 
 ## Files
 
-`index.html`, `page.css`, `sw.js`, `manifest.webmanifest` and `CNAME`. `page.css` holds the page colours and print rules (`.page-privacy`). The cache is named `privacy-page-v20`; change that name when the page changes in a way the old copy must not keep.
+`index.html`, `page.css`, `sw.js`, `manifest.webmanifest` and `CNAME`. `page.css` holds the page colours and print rules (`.page-privacy`). The cache is named `privacy-page-v21`; change that name when the page changes in a way the old copy must not keep.

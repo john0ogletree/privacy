@@ -4,6 +4,10 @@ Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-19
 
+### 21:07 ET
+
+- Update the policy text so it says service workers keep each page's own stylesheet too, not only the shared stylesheet. Bump the page cache to `privacy-page-v21`.
+
 ### 20:47 ET
 
 - Move the page colours and print rules (`.page-privacy`) into a local `page.css` file loaded after `kernel.css`. Allow the page's own stylesheet in the content security policy and keep it in the service worker cache. Bump the cache to `privacy-page-v20`. The page looks the same.
