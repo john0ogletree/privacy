@@ -29,4 +29,4 @@ This is `privacy/og.png` in the `media` repo, 1200 × 630. It is the image that 
 
 ## Files
 
-`index.html`, `sw.js`, `manifest.webmanifest` and `CNAME`. The page colours and print rules (`.page-privacy`) are utility classes in `kernel.css`. The cache is named `privacy-page-v23`; change that name when the page changes in a way the old copy must not keep.
+`index.html`, `sw.js`, `manifest.webmanifest` and `CNAME`. The page colours and print rules (`.page-privacy`) are utility classes in `kernel.css`. The cache is named `privacy-page-v24`; change that name when the page changes in a way the old copy must not keep.
