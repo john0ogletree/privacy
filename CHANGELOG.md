@@ -4,6 +4,10 @@ Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-19
 
+### 23:48 ET
+
+- Use colon responsive class names on the privacy page, such as `max-w-300:text-23`, `max-w-240:var-card-gap`, `max-h-480:gap-4`, `print:pb-0` and `light:shadow-2`. The page looks the same. Bump the cache to `privacy-page-v25`.
+
 ### 23:05 ET
 
 - Share more duplicate utility classes in `css.jao.life/kernel.css`, so the page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to `privacy-page-v24`.
