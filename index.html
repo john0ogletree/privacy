@@ -23,19 +23,20 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src https://css.jao.life 'unsafe-inline'; img-src data: https://media.jao.life; script-src 'sha256-G7wrk1EMYhfZoVuIDWS+EoyCvNHIlrA3Jwhs5Wrs9mE=' 'sha256-HBZT28VOtei1bge9FwK8Ac+pVs/EJC5nTri4g4kA0dk=' https://banner.jao.life https://tip.jao.life; worker-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src https://css.jao.life 'unsafe-inline'; img-src data: https://media.jao.life; script-src https://css.jao.life 'sha256-G7wrk1EMYhfZoVuIDWS+EoyCvNHIlrA3Jwhs5Wrs9mE=' 'sha256-HBZT28VOtei1bge9FwK8Ac+pVs/EJC5nTri4g4kA0dk=' https://banner.jao.life https://tip.jao.life; worker-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="https://media.jao.life/privacy/apple-touch-icon.png">
 <link rel="icon" href="https://media.jao.life/privacy/favicon.ico" sizes="32x32">
 <link rel="icon" type="image/svg+xml" href="https://media.jao.life/privacy/favicon.svg" sizes="any">
 <link rel="stylesheet" href="https://css.jao.life/kernel.css">
+<script src="https://css.jao.life/site.js"></script>
 </head>
 <body class="page-privacy m-0 min-h-1 bg-bg text-text font-sans text-23 leading-7 font-smooth-1 wrap-1 max-w-300:text-23 pb-1 print:pb-0">
 <main class="max-w-strip m-3 p-14">
   <header class="mb-6">
     <h1 class="m-0 text-24 max-w-300:text-24 tracking-1 leading-6">Privacy <span class="text-accent">Policy</span></h1>
     <p class="lede m-4 text-muted max-w-strip">How I handle data on jao.life and its sites.</p>
-    <p class="lede m-4 text-muted max-w-strip">Last updated: 17 December 2026.</p>
+    <p class="lede m-4 text-muted max-w-strip">Last updated: 20 December 2026.</p>
     <p class="pledge m-5 p-15 max-w-300:p-15 bg-surface border-1 border-l-1 rounded-2 text-25 text-muted"><b class="text-text font-semibold">Short version:</b> these sites set no cookies, use no analytics and run no trackers. I do not sell or share data about you.</p>
     <p class="pledge m-5 p-15 max-w-300:p-15 bg-surface border-1 border-l-1 rounded-2 text-25 text-muted"><b class="text-text font-semibold">Email note:</b> Don't worry, this is not a scamming email. It is just a verified hashed version that I will use as a temporary address until my own email service is back online.</p>
   </header>
@@ -63,8 +64,9 @@
   <section class="mt-7 pt-2 border-t-1" aria-labelledby="storage">
     <h2 id="storage" class="m-9 text-26 font-semibold">Local storage and offline files</h2>
     <p class="m-10">The banner can save a hide choice in your browser's local storage under the name <code>jao-eas-hidden</code>. A service worker clears that choice on your next visit, so the banner shows again.</p>
-    <p class="m-10">My service workers also keep a copy of each page and the shared stylesheet on your device so the pages open with no network. This storage stays on your device. You can clear it in your browser settings.</p>
-    <p class="m-10">The banner and tip scripts come from my own domains, banner.jao.life and tip.jao.life. The tip script loads only when you tap the tip card.</p>
+    <p class="m-10">The Auto, Light and Dark buttons in the footer save your theme choice in your browser's local storage under the name <code>jao-theme</code>. The value is <code>light</code> or <code>dark</code>, or is removed for Auto, which follows your device setting. It stays on your device, is not a cookie and is not sent anywhere. It is used only to draw the page in the theme you picked.</p>
+    <p class="m-10">My service workers also keep a copy of each page, the shared stylesheet and the shared helper script on your device so the pages open with no network. This storage stays on your device. You can clear it in your browser settings.</p>
+    <p class="m-10">The shared helper, banner and tip scripts come from my own domains, css.jao.life, banner.jao.life and tip.jao.life. The shared helper (site.js) loads with every page and draws the theme buttons. The tip script loads only when you tap the tip card.</p>
   </section>
 
   <section class="mt-7 pt-2 border-t-1" aria-labelledby="tips">
@@ -94,9 +96,16 @@
     <p class="m-10">I will update this page when my sites change. The date at the top shows the last update.</p>
   </section>
 
-  <footer class="mt-7 pt-2 border-t-1 text-muted text-27">
-    <p class="m-9">Privacy policy for <a class="text-text underline-offset-1 decoration-line hover-decoration-currentcolor focus-visible-outline-3 focus-visible-outline-offset-3 focus-visible-rounded-7" href="https://jao.life/">jao.life</a> and its sites.</p>
-    <p class="m-9">Questions? Write to <a class="text-text underline-offset-1 decoration-line hover-decoration-currentcolor focus-visible-outline-3 focus-visible-outline-offset-3 focus-visible-rounded-7" href="mailto:101508141507120520180505@proton.me">101508141507120520180505@proton.me</a>.</p>
+  <footer class="site-foot">
+    <p>Privacy policy for <a href="https://jao.life/">jao.life</a> and its sites.</p>
+    <p>Questions? Write to <a href="mailto:101508141507120520180505@proton.me">101508141507120520180505@proton.me</a>.</p>
+    <p>About this site: the privacy policy for jao.life and its sites. No cookies, no accounts, no tracking. Your theme choice is saved in this browser only.</p>
+    <p>Updated December 20, 2026.</p>
+    <nav class="foot-links" aria-label="Site links">
+      <a href="https://jao.life/">jao.life</a>
+      <a href="https://jao.life/updates/">Updates</a>
+      <a href="https://privacy.jao.life/">Privacy policy</a>
+    </nav>
   </footer>
 </main>
 

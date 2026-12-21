@@ -2,6 +2,17 @@
 
 Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-20
+
+### 22:05 ET
+
+- Add the shared helper script from `css.jao.life/site.js` to the page and allow it in the content security policy. It adds the Auto, Light and Dark theme buttons to the footer, saved in this browser only under `jao-theme`.
+- Add a paragraph to "Local storage and offline files" about the saved theme choice (`jao-theme` in local storage, not a cookie, never sent anywhere), and list the shared helper script among the files from my own domains. Update the last-updated date to 20 December 2026.
+- Rework the footer: contact email, About note, updated date and links to `jao.life`, `jao.life/updates/` and `privacy.jao.life`.
+- Add `404.html`, a copy of the shared not-found page.
+- Cache `https://css.jao.life/site.js` in the service worker beside the shared stylesheet. Bump the cache to `privacy-page-v26`.
+- Note the new footer, stored theme choice, helper script and 404 page in the README.
+
 ## 2026-12-19
 
 ### 23:48 ET
