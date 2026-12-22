@@ -2,6 +2,13 @@
 
 Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-22
+
+### 01:12 ET
+
+- Add `updates.jao.life` to the list of sites this policy covers, point the Updates link in the footer and `404.html` at `updates.jao.life`, and update the last-updated and footer dates to 22 December 2026.
+- Bump the page cache to `privacy-page-v28`.
+
 ## 2026-12-21
 
 ### 15:20 ET
