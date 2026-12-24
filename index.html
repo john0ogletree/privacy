@@ -23,13 +23,13 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src https://css.jao.life 'unsafe-inline'; img-src data: https://media.jao.life; script-src https://css.jao.life 'sha256-G7wrk1EMYhfZoVuIDWS+EoyCvNHIlrA3Jwhs5Wrs9mE=' 'sha256-HBZT28VOtei1bge9FwK8Ac+pVs/EJC5nTri4g4kA0dk=' https://banner.jao.life https://tip.jao.life; worker-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src https://css.jao.life 'unsafe-inline'; img-src data: https://media.jao.life; script-src https://js.jao.life 'sha256-G7wrk1EMYhfZoVuIDWS+EoyCvNHIlrA3Jwhs5Wrs9mE=' 'sha256-HBZT28VOtei1bge9FwK8Ac+pVs/EJC5nTri4g4kA0dk=' https://banner.jao.life https://tip.jao.life; worker-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="https://media.jao.life/privacy/apple-touch-icon.png">
 <link rel="icon" href="https://media.jao.life/privacy/favicon.ico" sizes="32x32">
 <link rel="icon" type="image/svg+xml" href="https://media.jao.life/privacy/favicon.svg" sizes="any">
 <link rel="stylesheet" href="https://css.jao.life/kernel.css">
-<script src="https://css.jao.life/site.js"></script>
+<script src="https://js.jao.life/site.js?v=1"></script>
 </head>
 <body class="page-privacy m-0 min-h-1 bg-bg text-text font-sans text-23 leading-7 font-smooth-1 wrap-1 max-w-300:text-23 pb-1 print:pb-0">
 <main class="max-w-strip m-3 p-14">
@@ -66,7 +66,7 @@
     <p class="m-10">The banner can save a hide choice in your browser's local storage under the name <code>jao-eas-hidden</code>. A service worker clears that choice on your next visit, so the banner shows again.</p>
     <p class="m-10">The Auto, Light and Dark buttons in the footer save your theme choice in your browser's local storage under the name <code>jao-theme</code>. The value is <code>light</code> or <code>dark</code>, or is removed for Auto, which follows your device setting. It stays on your device, is not a cookie and is not sent anywhere. It is used only to draw the page in the theme you picked.</p>
     <p class="m-10">My service workers also keep a copy of each page, the shared stylesheet and the shared helper script on your device so the pages open with no network. This storage stays on your device. You can clear it in your browser settings.</p>
-    <p class="m-10">The shared helper, banner and tip scripts come from my own domains, css.jao.life, banner.jao.life and tip.jao.life. The shared helper (site.js) loads with every page and draws the theme buttons. The tip script loads only when you tap the tip card.</p>
+    <p class="m-10">The shared stylesheet, helper, banner and tip files come from my own domains, css.jao.life, js.jao.life, banner.jao.life and tip.jao.life. The shared helper (site.js) loads with every page and draws the theme buttons. The tip script loads only when you tap the tip card.</p>
   </section>
 
   <section class="mt-7 pt-2 border-t-1" aria-labelledby="tips">
