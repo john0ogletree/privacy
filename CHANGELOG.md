@@ -2,6 +2,12 @@
 
 Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-26
+
+### 18:25 ET
+
+- Cover search.jao.life in the policy, note that the search page keeps its search index on your device, update the Last updated and Updated dates to December 26, 2026, bump the cache to `privacy-page-v30` and update the README.
+
 ## 2026-12-24
 
 ### 18:20 ET
