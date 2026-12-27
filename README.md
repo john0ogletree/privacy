@@ -10,7 +10,7 @@ It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark
 
 ## What the policy says
 
-- The policy covers jao.life and its sites: calc.jao.life, check.jao.life, resume.jao.life, review.jao.life, search.jao.life, updates.jao.life, midnight.jao.life and privacy.jao.life.
+- The policy covers jao.life and its sites: calc.jao.life, check.jao.life, resume.jao.life, review.jao.life, updates.jao.life, midnight.jao.life and privacy.jao.life.
 - The sites set no cookies, use no analytics and run no trackers.
 - Files and picture links on check.jao.life are handled in the browser. They are not uploaded to me.
 - The footer theme switch can save a theme choice in local storage under `jao-theme`. The banner can save a hide choice in local storage. Service workers keep copies of pages, the shared stylesheet and the shared helper script for offline use.

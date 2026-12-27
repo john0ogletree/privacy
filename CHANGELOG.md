@@ -2,6 +2,12 @@
 
 Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-27
+
+### 14:30 ET
+
+- Remove search.jao.life from the policy, since that site and its repo are deleted. Drop the line about the search page keeping its MCU film list on your device, update the Last updated and Updated dates to December 27, 2026, bump the cache to `privacy-page-v32` and update the README.
+
 ## 2026-12-26
 
 ### 19:40 ET
