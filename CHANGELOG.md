@@ -4,6 +4,12 @@ Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-27
 
+### 09:12 ET
+
+- Add a work in progress notice under the title and a line in the footer. The notice uses the `.site-wip` rule in `kernel.css`. Bump the cache to `privacy-page-v35` and update the README.
+
+## 2026-12-27
+
 ### 16:05 ET
 
 - Add search.jao.life back to the covered sites and note that the search page keeps its MCU film list on your device. Bump the cache to `privacy-page-v34` and update the README.
