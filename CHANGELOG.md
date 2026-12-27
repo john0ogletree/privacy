@@ -4,6 +4,10 @@ Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-26
 
+### 19:40 ET
+
+- Say that the search page keeps its MCU film list on your device, in place of the search index, bump the cache to `privacy-page-v31` and update the README.
+
 ### 18:25 ET
 
 - Cover search.jao.life in the policy, note that the search page keeps its search index on your device, update the Last updated and Updated dates to December 26, 2026, bump the cache to `privacy-page-v30` and update the README.
