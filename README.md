@@ -2,33 +2,68 @@
 
 The privacy policy for [jao.life](https://jao.life) and its sites, at [privacy.jao.life](https://privacy.jao.life).
 
-## What this is
+## In plain words
 
-Three files: `index.html`, `sw.js` and `manifest.webmanifest`. Its styles come from the shared stylesheet at `css.jao.life`, with the page colours and print rules (`.page-privacy`) as utility classes on the page elements. The page loads the shared helper script from `js.jao.life/site.js?v=1`, the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it. The helper script adds the Auto, Light and Dark buttons to the footer and saves the theme choice in this browser only, under `jao-theme` in local storage. A small service worker keeps the page, the shared stylesheet and the helper script in the browser, so the page also opens with no network, and clears the banner's saved hide choice so the strip shows again on each visit. The page shows a notice under the title that the site is a work in progress, using the `.site-wip` rule in `kernel.css`, and a line in the footer. The footer has an About note, the updated date and links to `jao.life`, `updates.jao.life` and `privacy.jao.life`, plus the contact email. The 404 page is a copy of the shared `css/404.html`. The tab icon, app icons and share card are in the `media` repo, served at `media.jao.life`, at `privacy/favicon.svg`, `privacy/icon-192.png`, `privacy/icon-512.png`, `privacy/apple-touch-icon.png` and `privacy/og.png`. The SVG tab icon follows the light or dark setting of the device; the app icons stay black on white. A web manifest lets a visitor add the policy to a phone home screen and open it full screen, with a preview of the policy in the install prompt.
+This page explains what the jao.life sites do with your information.
+In short: the sites set no cookies, use no analytics, and run no trackers. These words are explained below.
 
-It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark setting of the device or the footer theme switch, and has no analytics, no cookies and no tracking.
+## Words used here
+
+- **Cookie:** a small file a website can ask your browser to store so it can remember you later.
+- **Analytics:** tools that count visitors and see how people use a site.
+- **Tracker:** a tool that follows what you do across sites.
+- **Referrer:** the address of the page you came from.
+- **Service worker:** a small helper that saves copies of pages and files in your browser for offline use. The saved copy is called a cache.
+- **Local storage (`localStorage`):** a small storage box inside the browser. It keeps data on this device only, not on a server.
+- **Web manifest:** a small setup file. It gives a page a name, colours, and icons, and lets a visitor add the page to a phone home screen.
+- **Tab icon:** the small picture in a browser tab. **Home-screen icons:** the pictures on a phone's main screen. **Share card:** the picture shown when a link is shared.
+- **Install prompt:** the question a device shows when you choose to add a page to the home screen.
+- **Pixel (px):** a tiny dot on a screen.
+- **GitHub Pages:** the service that keeps the site files online.
 
 ## What the policy says
 
-- The policy covers jao.life and its sites: calc.jao.life, check.jao.life, resume.jao.life, review.jao.life, search.jao.life, map.jao.life, updates.jao.life, midnight.jao.life and privacy.jao.life.
-- The sites set no cookies, use no analytics and run no trackers.
-- Files and picture links on check.jao.life are handled in the browser. They are not uploaded to me.
-- The search page at search.jao.life searches the MCU film lineup in the browser and keeps its MCU film list in the service worker cache.
-- The map page at map.jao.life loads the Leaflet library from unpkg.com and map tiles from tile.openstreetmap.org, with no cookies, no referrer and nothing saved in the browser.
-- The footer theme switch can save a theme choice in local storage under `jao-theme`. The banner can save a hide choice in local storage. Service workers keep copies of pages, the shared stylesheet and the shared helper script for offline use.
+- The policy covers jao.life and its sites: calc.jao.life, check.jao.life, resume.jao.life, review.jao.life, search.jao.life, map.jao.life, updates.jao.life, midnight.jao.life, and privacy.jao.life.
+- The sites set no cookies, use no analytics, and run no trackers.
+- Files and picture links on check.jao.life are handled in your browser. They are not uploaded to me.
+- The search page at search.jao.life searches the catalog in your browser. It keeps the catalog in the service worker's saved copy for offline use.
+- The map page at map.jao.life loads the Leaflet library from unpkg.com and map tiles from tile.openstreetmap.org. It sets no cookies, sends no referrer, and saves nothing in the browser.
+- The footer theme switch can save a theme choice in local storage under `jao-theme`. The banner can save a hide choice in local storage. Service workers keep copies of pages, the shared style sheet, and the shared helper script for offline use.
 - The tip dialog opens payment providers on their own sites. I do not receive card or bank details.
-- GitHub Pages hosts the files and handles its own server logs under GitHub's privacy statement.
+- GitHub Pages keeps the files online and handles its own server logs under GitHub's privacy statement.
+
+## What this site is made of
+
+The site uses three files: `index.html`, `sw.js`, and `manifest.webmanifest`.
+Its styles come from the shared style sheet at `css.jao.life`.
+The page loads the shared helper script from `js.jao.life/site.js?v=1`, the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it.
+
+The helper script adds the **Auto**, **Light**, and **Dark** buttons to the footer. It saves the theme choice in this browser only, under `jao-theme`.
+A service worker keeps the page, the shared style sheet, and the helper script in the browser, so the page also opens with no network. It clears the banner's saved hide choice, so the strip shows again on each visit.
+
+The page shows a work-in-progress notice under the title and a line in the footer.
+The footer has an About note, the updated date, links to `jao.life`, `updates.jao.life`, and `privacy.jao.life`, and the contact email.
+The 404 page is a copy of the shared `css/404.html`.
+
+The tab icon, home-screen icons, and share card are in the `media` repo at `media.jao.life/privacy/`.
+The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.
+The web manifest lets a visitor add the policy to a phone home screen and open it full screen. The install prompt shows a preview of the policy.
+
+It opens from a watch, phone, tablet, computer, or TV. It follows the light or dark setting of the device, or the footer theme switch. It has no analytics, no cookies, and no tracking.
 
 ## Screen sizes
 
-The page reads from a 200 px watch to a wide TV. Below 300 px the heading, text and padding shrink, and the policy boxes get less padding.
+The page reads from a 200 px watch to a wide TV. Below 300 px, the heading, text, and padding shrink, and the policy boxes get less padding.
 
 ## Share card
 
 <img src="https://media.jao.life/privacy/og.png" width="520" alt="The share card for the page">
 
-This is `privacy/og.png` in the `media` repo, 1200 × 630. It is the image that other sites show when a link to privacy.jao.life is shared.
+This is `privacy/og.png` in the `media` repo, 1200 × 630. It is the picture that other sites show when a link to privacy.jao.life is shared.
 
 ## Files
 
-`index.html`, `sw.js`, `manifest.webmanifest`, `404.html` and `CNAME`. The page colours and print rules (`.page-privacy`) are utility classes in `kernel.css`. The cache is named `privacy-page-v35`; change that name when the page changes in a way the old copy must not keep.
+`index.html`, `sw.js`, `manifest.webmanifest`, `404.html`, and `CNAME`.
+The saved copy in the service worker is named `privacy-page-v35`. Change that name when the page changes in a way the old copy must not keep.
+
+The site has no build step, no ready-made code packages, and no server.
