@@ -23,7 +23,7 @@ In short: the sites set no cookies, use no analytics, and run no trackers. These
 
 ## What the policy says
 
-- The policy covers jao.life and its sites: calc.jao.life, check.jao.life, resume.jao.life, review.jao.life, search.jao.life, map.jao.life, updates.jao.life, midnight.jao.life, and privacy.jao.life.
+- The policy covers jao.life and its sites, including calc.jao.life, check.jao.life, resume.jao.life, review.jao.life, search.jao.life, map.jao.life, updates.jao.life, midnight.jao.life, and privacy.jao.life. It also covers the files these sites load from css.jao.life, banner.jao.life, tip.jao.life, and media.jao.life.
 - The sites set no cookies, use no analytics, and run no trackers.
 - Files and picture links on check.jao.life are handled in your browser. They are not uploaded to me.
 - The search page at search.jao.life searches the catalog in your browser. It keeps the catalog in the service worker's saved copy for offline use.
