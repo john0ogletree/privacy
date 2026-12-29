@@ -36,7 +36,7 @@ In short: the sites set no cookies, use no analytics, and run no trackers. These
 
 The site uses three files: `index.html`, `sw.js`, and `manifest.webmanifest`.
 Its styles come from the shared style sheet at `css.jao.life`.
-The page loads the shared helper script from `js.jao.life/site.js?v=1`, the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it.
+The page loads the shared helper script from `js.jao.life/site.js?v=2`, the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it.
 
 The helper script adds the **Auto**, **Light**, and **Dark** buttons to the footer. It saves the theme choice in this browser only, under `jao-theme`.
 A service worker keeps the page, the shared style sheet, and the helper script in the browser, so the page also opens with no network. It clears the banner's saved hide choice, so the strip shows again on each visit.
@@ -64,6 +64,6 @@ This is `privacy/og.png` in the `media` repo, 1200 × 630. It is the picture tha
 ## Files
 
 `index.html`, `sw.js`, `manifest.webmanifest`, `404.html`, and `CNAME`.
-The saved copy in the service worker is named `privacy-page-v35`. Change that name when the page changes in a way the old copy must not keep.
+The saved copy in the service worker is named `privacy-page-v36`. Change that name when the page changes in a way the old copy must not keep.
 
 The site has no build step, no ready-made code packages, and no server.
