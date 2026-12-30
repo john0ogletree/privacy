@@ -1,7 +1,7 @@
 // Keeps the privacy page itself so it opens with no network.
 // The page has no tracking scripts; its styles and banner come from my own domains.
 
-const CACHE = 'privacy-page-v41';
+const CACHE = 'privacy-page-v42';
 const CSS = 'https://john0ogletree.github.io/css/kernel.css';
 const PAGE_CSS = 'https://john0ogletree.github.io/css/privacy.css';
 const SITE = 'https://john0ogletree.github.io/js/site.js?v=1';
