@@ -64,6 +64,6 @@ This is `privacy/og.png` in the `media` repo, 1200 × 630. It is the picture tha
 ## Files
 
 `index.html`, `sw.js`, `manifest.webmanifest`, `404.html`, and `CNAME`.
-The saved copy in the service worker is named `privacy-page-v36`. Change that name when the page changes in a way the old copy must not keep.
+The saved copy in the service worker is named `privacy-page-v37`. Change that name when the page changes in a way the old copy must not keep.
 
 The site has no build step, no ready-made code packages, and no server.

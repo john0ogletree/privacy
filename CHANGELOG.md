@@ -4,6 +4,10 @@ Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-30
 
+### 12:18 ET
+
+- Replace utility classes on the privacy page with semantic component names and bump the saved copy to `privacy-page-v37`.
+
 ### 10:01 ET
 
 - Load the page style sheet `privacy.css` from `css.jao.life` after `kernel.css`, keep it in the service worker, and bump the saved copy to `privacy-page-v36`.
