@@ -4,6 +4,10 @@ Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-30
 
+### 13:58 ET
+
+- Update the content security policy inline script hashes after the GitHub Pages URL change.
+
 ### 13:51 ET
 
 - Move the page to `https://john0ogletree.github.io/privacy/`, remove the custom domain and CNAME file, update manifest links, and bump the saved copy to `privacy-page-v39`.
