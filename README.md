@@ -45,7 +45,7 @@ The page shows a work-in-progress notice under the title and a line in the foote
 The footer has an About note, the updated date, links to `jao.life`, `updates.jao.life`, and `privacy.jao.life`, and the contact email.
 The 404 page is a copy of the shared `css/404.html`.
 
-The tab icon, home-screen icons, and share card are in the `media` repo at `media.jao.life/privacy/`.
+The tab icon and home-screen icons are in the `icon` repo at `icon.jao.life/privacy/`. The share card is in the `media` repo at `media.jao.life/privacy/`.
 The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.
 The web manifest lets a visitor add the policy to a phone home screen and open it full screen. The install prompt shows a preview of the policy.
 
@@ -64,6 +64,6 @@ This is `privacy/og.png` in the `media` repo, 1200 × 630. It is the picture tha
 ## Files
 
 `index.html`, `sw.js`, `manifest.webmanifest`, `404.html`, and `CNAME`.
-The saved copy in the service worker is named `privacy-page-v37`. Change that name when the page changes in a way the old copy must not keep.
+The saved copy in the service worker is named `privacy-page-v38`. Change that name when the page changes in a way the old copy must not keep.
 
 The site has no build step, no ready-made code packages, and no server.
