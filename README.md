@@ -23,7 +23,7 @@ In short: the sites set no cookies, use no analytics, and run no trackers. These
 
 ## What the policy says
 
-- The policy covers john0ogletree.github.io/Link-in-bio and its sites, including john0ogletree.github.io/calc, john0ogletree.github.io/check, john0ogletree.github.io/resume, john0ogletree.github.io/review, john0ogletree.github.io/search, john0ogletree.github.io/updates, john0ogletree.github.io/midnight, and john0ogletree.github.io/privacy. It also covers the files these sites load from john0ogletree.github.io/css, john0ogletree.github.io/banner, john0ogletree.github.io/Tip, and john0ogletree.github.io/media.
+- The policy covers john0ogletree.github.io/Link-in-bio and its sites, including john0ogletree.github.io/calc, john0ogletree.github.io/check, john0ogletree.github.io/resume, john0ogletree.github.io/review, john0ogletree.github.io/search, john0ogletree.github.io/updates, john0ogletree.github.io/midnight, and john0ogletree.github.io/privacy. It also covers the files these sites load from john0ogletree.github.io/css, john0ogletree.github.io/banner, john0ogletree.github.io/Tip, john0ogletree.github.io/media, and the single-image picture repos.
 - The sites set no cookies, use no analytics, and run no trackers.
 - Files and picture links on john0ogletree.github.io/check are handled in your browser. They are not uploaded to me.
 - The search page at john0ogletree.github.io/search searches the catalog in your browser. It keeps the catalog in the service worker's saved copy for offline use.
@@ -44,7 +44,7 @@ The page shows a work-in-progress notice under the title and a line in the foote
 The footer has an About note, the updated date, links to `john0ogletree.github.io/Link-in-bio`, `john0ogletree.github.io/updates`, and `john0ogletree.github.io/privacy`, and the contact email.
 The 404 page is a copy of the shared `css/404.html`.
 
-The tab icon and home-screen icons are in the `icon` repo at `john0ogletree.github.io/icon/privacy/`. The share card is in the `media` repo at `john0ogletree.github.io/media/privacy/`.
+The tab icon and home-screen icons are in the `icon` repo at `john0ogletree.github.io/icon/privacy/`. The share card is in the `privacy-og` repo at `john0ogletree.github.io/privacy-og/og.png`.
 The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.
 The web manifest lets a visitor add the policy to a phone home screen and open it full screen. The install prompt shows a preview of the policy.
 
@@ -56,13 +56,13 @@ The page reads from a 200 px watch to a wide TV. Below 300 px, the heading, text
 
 ## Share card
 
-<img src="https://john0ogletree.github.io/media/privacy/og.png" width="520" alt="The share card for the page">
+<img src="https://john0ogletree.github.io/privacy-og/og.png" width="520" alt="The share card for the page">
 
-This is `privacy/og.png` in the `media` repo, 1200 × 630. It is the picture that other sites show when a link to john0ogletree.github.io/privacy is shared.
+This is `og.png` in the `privacy-og` repo, 1200 × 630. It is the picture that other sites show when a link to john0ogletree.github.io/privacy is shared.
 
 ## Files
 
 `index.html`, `sw.js`, `manifest.webmanifest`, and `404.html`.
-The saved copy in the service worker is named `privacy-page-v42`. Change that name when the page changes in a way the old copy must not keep.
+The saved copy in the service worker is named `privacy-page-v43`. Change that name when the page changes in a way the old copy must not keep.
 
 The site has no build step, no ready-made code packages, and no server.

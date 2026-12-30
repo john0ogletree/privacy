@@ -4,6 +4,10 @@ Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-30
 
+### 16:31 ET
+
+- Move the share card and install screenshots into single-file repos, update links and manifest screenshots, and bump the page cache to `privacy-page-v43`.
+
 ### 16:05 ET
 
 - Remove the Map link and policy section, update the README, and bump the saved copy to `privacy-page-v42`.
