@@ -6,7 +6,7 @@ Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ### 13:58 ET
 
-- Update the content security policy inline script hashes after the GitHub Pages URL change.
+- Update the content security policy inline script hashes after the GitHub Pages URL change, and bump the saved copy to `privacy-page-v40`.
 
 ### 13:51 ET
 
