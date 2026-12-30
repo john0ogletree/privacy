@@ -28,18 +28,18 @@ In short: the sites set no cookies, use no analytics, and run no trackers. These
 - Files and picture links on check.jao.life are handled in your browser. They are not uploaded to me.
 - The search page at search.jao.life searches the catalog in your browser. It keeps the catalog in the service worker's saved copy for offline use.
 - The map page at map.jao.life loads the Leaflet library from unpkg.com and map tiles from tile.openstreetmap.org. It sets no cookies, sends no referrer, and saves nothing in the browser.
-- The footer theme switch can save a theme choice in local storage under `jao-theme`. The banner can save a hide choice in local storage. Service workers keep copies of pages, the shared style sheet, and the shared helper script for offline use.
+- The footer theme switch can save a theme choice in local storage under `jao-theme`. The banner can save a hide choice in local storage. Service workers keep copies of pages, the shared and page style sheets, and the shared helper script for offline use.
 - The tip dialog opens payment providers on their own sites. I do not receive card or bank details.
 - GitHub Pages keeps the files online and handles its own server logs under GitHub's privacy statement.
 
 ## What this site is made of
 
 The site uses three files: `index.html`, `sw.js`, and `manifest.webmanifest`.
-Its styles come from the shared style sheet at `css.jao.life`.
+Its styles come from the shared style sheet `kernel.css` and the page style sheet `privacy.css` at `css.jao.life`.
 The page loads the shared helper script from `js.jao.life/site.js?v=1`, the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it.
 
 The helper script adds the **Auto**, **Light**, and **Dark** buttons to the footer. It saves the theme choice in this browser only, under `jao-theme`.
-A service worker keeps the page, the shared style sheet, and the helper script in the browser, so the page also opens with no network. It clears the banner's saved hide choice, so the strip shows again on each visit.
+A service worker keeps the page, the shared and page style sheets, and the helper script in the browser, so the page also opens with no network. It clears the banner's saved hide choice, so the strip shows again on each visit.
 
 The page shows a work-in-progress notice under the title and a line in the footer.
 The footer has an About note, the updated date, links to `jao.life`, `updates.jao.life`, and `privacy.jao.life`, and the contact email.
@@ -64,6 +64,6 @@ This is `privacy/og.png` in the `media` repo, 1200 × 630. It is the picture tha
 ## Files
 
 `index.html`, `sw.js`, `manifest.webmanifest`, `404.html`, and `CNAME`.
-The saved copy in the service worker is named `privacy-page-v35`. Change that name when the page changes in a way the old copy must not keep.
+The saved copy in the service worker is named `privacy-page-v36`. Change that name when the page changes in a way the old copy must not keep.
 
 The site has no build step, no ready-made code packages, and no server.
