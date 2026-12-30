@@ -1,10 +1,10 @@
 // Keeps the privacy page itself so it opens with no network.
 // The page has no tracking scripts; its styles and banner come from my own domains.
 
-const CACHE = 'privacy-page-v38';
-const CSS = 'https://css.jao.life/kernel.css';
-const PAGE_CSS = 'https://css.jao.life/privacy.css';
-const SITE = 'https://js.jao.life/site.js?v=1';
+const CACHE = 'privacy-page-v39';
+const CSS = 'https://john0ogletree.github.io/css/kernel.css';
+const PAGE_CSS = 'https://john0ogletree.github.io/css/privacy.css';
+const SITE = 'https://john0ogletree.github.io/js/site.js?v=1';
 const FILES = ['./', './index.html'];
 
 self.addEventListener('install', (event) => {

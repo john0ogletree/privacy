@@ -1,6 +1,6 @@
-# privacy.jao.life
+# john0ogletree.github.io/privacy
 
-The privacy policy for [jao.life](https://jao.life) and its sites, at [privacy.jao.life](https://privacy.jao.life).
+The privacy policy for [jao.life](https://john0ogletree.github.io/Link-in-bio) and its sites, at [john0ogletree.github.io/privacy](https://john0ogletree.github.io/privacy).
 
 ## In plain words
 
@@ -23,11 +23,11 @@ In short: the sites set no cookies, use no analytics, and run no trackers. These
 
 ## What the policy says
 
-- The policy covers jao.life and its sites, including calc.jao.life, check.jao.life, resume.jao.life, review.jao.life, search.jao.life, map.jao.life, updates.jao.life, midnight.jao.life, and privacy.jao.life. It also covers the files these sites load from css.jao.life, banner.jao.life, tip.jao.life, and media.jao.life.
+- The policy covers jao.life and its sites, including john0ogletree.github.io/calc, john0ogletree.github.io/check, john0ogletree.github.io/resume, john0ogletree.github.io/review, john0ogletree.github.io/search, john0ogletree.github.io/map, john0ogletree.github.io/updates, john0ogletree.github.io/midnight, and john0ogletree.github.io/privacy. It also covers the files these sites load from john0ogletree.github.io/css, john0ogletree.github.io/banner, john0ogletree.github.io/Tip, and john0ogletree.github.io/media.
 - The sites set no cookies, use no analytics, and run no trackers.
-- Files and picture links on check.jao.life are handled in your browser. They are not uploaded to me.
-- The search page at search.jao.life searches the catalog in your browser. It keeps the catalog in the service worker's saved copy for offline use.
-- The map page at map.jao.life loads the Leaflet library from unpkg.com and map tiles from tile.openstreetmap.org. It sets no cookies, sends no referrer, and saves nothing in the browser.
+- Files and picture links on john0ogletree.github.io/check are handled in your browser. They are not uploaded to me.
+- The search page at john0ogletree.github.io/search searches the catalog in your browser. It keeps the catalog in the service worker's saved copy for offline use.
+- The map page at john0ogletree.github.io/map loads the Leaflet library from unpkg.com and map tiles from tile.openstreetmap.org. It sets no cookies, sends no referrer, and saves nothing in the browser.
 - The footer theme switch can save a theme choice in local storage under `jao-theme`. The banner can save a hide choice in local storage. Service workers keep copies of pages, the shared and page style sheets, and the shared helper script for offline use.
 - The tip dialog opens payment providers on their own sites. I do not receive card or bank details.
 - GitHub Pages keeps the files online and handles its own server logs under GitHub's privacy statement.
@@ -35,17 +35,17 @@ In short: the sites set no cookies, use no analytics, and run no trackers. These
 ## What this site is made of
 
 The site uses three files: `index.html`, `sw.js`, and `manifest.webmanifest`.
-Its styles come from the shared style sheet `kernel.css` and the page style sheet `privacy.css` at `css.jao.life`.
-The page loads the shared helper script from `js.jao.life/site.js?v=1`, the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it.
+Its styles come from the shared style sheet `kernel.css` and the page style sheet `privacy.css` at `john0ogletree.github.io/css`.
+The page loads the shared helper script from `john0ogletree.github.io/js/site.js?v=1`, the common banner from `john0ogletree.github.io/banner`, and its tip dialog from `john0ogletree.github.io/Tip` only when you open it.
 
 The helper script adds the **Auto**, **Light**, and **Dark** buttons to the footer. It saves the theme choice in this browser only, under `jao-theme`.
 A service worker keeps the page, the shared and page style sheets, and the helper script in the browser, so the page also opens with no network. It clears the banner's saved hide choice, so the strip shows again on each visit.
 
 The page shows a work-in-progress notice under the title and a line in the footer.
-The footer has an About note, the updated date, links to `jao.life`, `updates.jao.life`, and `privacy.jao.life`, and the contact email.
+The footer has an About note, the updated date, links to `jao.life`, `john0ogletree.github.io/updates`, and `john0ogletree.github.io/privacy`, and the contact email.
 The 404 page is a copy of the shared `css/404.html`.
 
-The tab icon and home-screen icons are in the `icon` repo at `icon.jao.life/privacy/`. The share card is in the `media` repo at `media.jao.life/privacy/`.
+The tab icon and home-screen icons are in the `icon` repo at `john0ogletree.github.io/icon/privacy/`. The share card is in the `media` repo at `john0ogletree.github.io/media/privacy/`.
 The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.
 The web manifest lets a visitor add the policy to a phone home screen and open it full screen. The install prompt shows a preview of the policy.
 
@@ -57,13 +57,13 @@ The page reads from a 200 px watch to a wide TV. Below 300 px, the heading, text
 
 ## Share card
 
-<img src="https://media.jao.life/privacy/og.png" width="520" alt="The share card for the page">
+<img src="https://john0ogletree.github.io/media/privacy/og.png" width="520" alt="The share card for the page">
 
-This is `privacy/og.png` in the `media` repo, 1200 × 630. It is the picture that other sites show when a link to privacy.jao.life is shared.
+This is `privacy/og.png` in the `media` repo, 1200 × 630. It is the picture that other sites show when a link to john0ogletree.github.io/privacy is shared.
 
 ## Files
 
-`index.html`, `sw.js`, `manifest.webmanifest`, `404.html`, and `CNAME`.
-The saved copy in the service worker is named `privacy-page-v38`. Change that name when the page changes in a way the old copy must not keep.
+`index.html`, `sw.js`, `manifest.webmanifest`, and `404.html`.
+The saved copy in the service worker is named `privacy-page-v39`. Change that name when the page changes in a way the old copy must not keep.
 
 The site has no build step, no ready-made code packages, and no server.
