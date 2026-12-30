@@ -1,10 +1,10 @@
 # john0ogletree.github.io/privacy
 
-The privacy policy for [jao.life](https://john0ogletree.github.io/Link-in-bio) and its sites, at [john0ogletree.github.io/privacy](https://john0ogletree.github.io/privacy).
+The privacy policy for [john0ogletree.github.io/Link-in-bio](https://john0ogletree.github.io/Link-in-bio) and its sites, at [john0ogletree.github.io/privacy](https://john0ogletree.github.io/privacy).
 
 ## In plain words
 
-This page explains what the jao.life sites do with your information.
+This page explains what the john0ogletree.github.io sites do with your information.
 In short: the sites set no cookies, use no analytics, and run no trackers. These words are explained below.
 
 ## Words used here
@@ -23,7 +23,7 @@ In short: the sites set no cookies, use no analytics, and run no trackers. These
 
 ## What the policy says
 
-- The policy covers jao.life and its sites, including john0ogletree.github.io/calc, john0ogletree.github.io/check, john0ogletree.github.io/resume, john0ogletree.github.io/review, john0ogletree.github.io/search, john0ogletree.github.io/map, john0ogletree.github.io/updates, john0ogletree.github.io/midnight, and john0ogletree.github.io/privacy. It also covers the files these sites load from john0ogletree.github.io/css, john0ogletree.github.io/banner, john0ogletree.github.io/Tip, and john0ogletree.github.io/media.
+- The policy covers john0ogletree.github.io/Link-in-bio and its sites, including john0ogletree.github.io/calc, john0ogletree.github.io/check, john0ogletree.github.io/resume, john0ogletree.github.io/review, john0ogletree.github.io/search, john0ogletree.github.io/map, john0ogletree.github.io/updates, john0ogletree.github.io/midnight, and john0ogletree.github.io/privacy. It also covers the files these sites load from john0ogletree.github.io/css, john0ogletree.github.io/banner, john0ogletree.github.io/Tip, and john0ogletree.github.io/media.
 - The sites set no cookies, use no analytics, and run no trackers.
 - Files and picture links on john0ogletree.github.io/check are handled in your browser. They are not uploaded to me.
 - The search page at john0ogletree.github.io/search searches the catalog in your browser. It keeps the catalog in the service worker's saved copy for offline use.
@@ -42,7 +42,7 @@ The helper script adds the **Auto**, **Light**, and **Dark** buttons to the foot
 A service worker keeps the page, the shared and page style sheets, and the helper script in the browser, so the page also opens with no network. It clears the banner's saved hide choice, so the strip shows again on each visit.
 
 The page shows a work-in-progress notice under the title and a line in the footer.
-The footer has an About note, the updated date, links to `jao.life`, `john0ogletree.github.io/updates`, and `john0ogletree.github.io/privacy`, and the contact email.
+The footer has an About note, the updated date, links to `john0ogletree.github.io/Link-in-bio`, `john0ogletree.github.io/updates`, and `john0ogletree.github.io/privacy`, and the contact email.
 The 404 page is a copy of the shared `css/404.html`.
 
 The tab icon and home-screen icons are in the `icon` repo at `john0ogletree.github.io/icon/privacy/`. The share card is in the `media` repo at `john0ogletree.github.io/media/privacy/`.
@@ -64,6 +64,6 @@ This is `privacy/og.png` in the `media` repo, 1200 × 630. It is the picture tha
 ## Files
 
 `index.html`, `sw.js`, `manifest.webmanifest`, and `404.html`.
-The saved copy in the service worker is named `privacy-page-v40`. Change that name when the page changes in a way the old copy must not keep.
+The saved copy in the service worker is named `privacy-page-v41`. Change that name when the page changes in a way the old copy must not keep.
 
 The site has no build step, no ready-made code packages, and no server.
