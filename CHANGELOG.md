@@ -2,6 +2,12 @@
 
 Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-31
+
+### 15:46 ET
+
+- Add Minesweeper to the sites the policy covers, update the Last updated date to 31 December 2026 and the README, and bump the saved copy to `privacy-page-v44`.
+
 ## 2026-12-30
 
 ### 16:31 ET
