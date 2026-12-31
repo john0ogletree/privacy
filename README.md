@@ -27,7 +27,7 @@ In short: the sites set no cookies, use no analytics, and run no trackers. These
 - The sites set no cookies, use no analytics, and run no trackers.
 - Files and picture links on john0ogletree.github.io/check are handled in your browser. They are not uploaded to me.
 - The search page at john0ogletree.github.io/search searches the catalog in your browser. It keeps the catalog in the service worker's saved copy for offline use.
-- The footer theme switch can save a theme choice in local storage under `jao-theme`. The banner can save a hide choice in local storage. Service workers keep copies of pages, the shared and page style sheets, and the shared helper script for offline use.
+- The footer theme switch can save a theme choice in local storage under `jao-theme`. The banner can save a hide choice in local storage. The Minesweeper page can save best times in local storage under `jao-minesweeper-best`. Service workers keep copies of pages, the shared and page style sheets, and the shared helper script for offline use.
 - The tip dialog opens payment providers on their own sites. I do not receive card or bank details.
 - GitHub Pages keeps the files online and handles its own server logs under GitHub's privacy statement.
 
@@ -63,6 +63,6 @@ This is `og.png` in the `privacy-og` repo, 1200 × 630. It is the picture that o
 ## Files
 
 `index.html`, `sw.js`, `manifest.webmanifest`, and `404.html`.
-The saved copy in the service worker is named `privacy-page-v44`. Change that name when the page changes in a way the old copy must not keep.
+The saved copy in the service worker is named `privacy-page-v45`. Change that name when the page changes in a way the old copy must not keep.
 
 The site has no build step, no ready-made code packages, and no server.

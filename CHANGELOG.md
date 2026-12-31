@@ -4,6 +4,10 @@ Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-31
 
+### 16:10 ET
+
+- Name the Minesweeper best-time key `jao-minesweeper-best` in the policy and README, and bump the saved copy to `privacy-page-v45`.
+
 ### 15:46 ET
 
 - Add Minesweeper to the sites the policy covers, update the Last updated date to 31 December 2026 and the README, and bump the saved copy to `privacy-page-v44`.
