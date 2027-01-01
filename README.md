@@ -35,7 +35,8 @@ In short: the sites set no cookies, use no analytics, and run no trackers. These
 
 The site uses three files: `index.html`, `sw.js`, and `manifest.webmanifest`.
 Its styles come from the shared style sheet `kernel.css` and the page style sheet `privacy.css` at `john0ogletree.github.io/css`.
-The page loads the shared helper script from `john0ogletree.github.io/js/site.js?v=1`, the common banner from `john0ogletree.github.io/banner`, and its tip dialog from `john0ogletree.github.io/Tip` only when you open it.
+The page loads the shared helper script from `john0ogletree.github.io/js/site.js?v=1`, the shared search box script from `john0ogletree.github.io/search/search.embed.js`, the common banner from `john0ogletree.github.io/banner`, and its tip dialog from `john0ogletree.github.io/Tip` only when you open it.
+The search box highlights matching words on the page and keeps nothing.
 
 The helper script adds the **Auto**, **Light**, and **Dark** buttons to the footer. It saves the theme choice in this browser only, under `jao-theme`.
 A service worker keeps the page, the shared and page style sheets, and the helper script in the browser, so the page also opens with no network. It clears the banner's saved hide choice, so the strip shows again on each visit.
@@ -63,6 +64,6 @@ This is `og.png` in the `privacy-og` repo, 1200 × 630. It is the picture that o
 ## Files
 
 `index.html`, `sw.js`, `manifest.webmanifest`, and `404.html`.
-The saved copy in the service worker is named `privacy-page-v49`. Change that name when the page changes in a way the old copy must not keep.
+The saved copy in the service worker is named `privacy-page-v51`. Change that name when the page changes in a way the old copy must not keep.
 
 The site has no build step, no ready-made code packages, and no server.

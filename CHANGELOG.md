@@ -4,6 +4,10 @@ Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2027-01-01
 
+### 17:30 ET
+
+- Add the shared search box from `search.embed.js`. It highlights matching words on the page. Bump the saved copy to `privacy-page-v51` and update the README.
+
 ### 16:05 ET
 
 - Add Markdown Preview to the sites the policy covers, name the draft key `jao-markdown-draft` in the policy and README, and bump the saved copy to `privacy-page-v50`.
