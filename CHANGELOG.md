@@ -4,6 +4,10 @@ Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2027-01-01
 
+### 16:05 ET
+
+- Add Markdown Preview to the sites the policy covers, name the draft key `jao-markdown-draft` in the policy and README, and bump the saved copy to `privacy-page-v50`.
+
 ### 00:50 ET
 
 - Remove Chime from the payment methods in the policy and from the tip card, update the Last updated date to 1 January 2027, and bump the saved copy to `privacy-page-v49`.
