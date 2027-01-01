@@ -23,11 +23,11 @@ In short: the sites set no cookies, use no analytics, and run no trackers. These
 
 ## What the policy says
 
-- The policy covers john0ogletree.github.io/Link-in-bio and its sites, including john0ogletree.github.io/calc, john0ogletree.github.io/check, john0ogletree.github.io/resume, john0ogletree.github.io/review, john0ogletree.github.io/search, john0ogletree.github.io/updates, john0ogletree.github.io/midnight, john0ogletree.github.io/minesweeper, john0ogletree.github.io/snake, and john0ogletree.github.io/privacy. It also covers the files these sites load from john0ogletree.github.io/css, john0ogletree.github.io/banner, john0ogletree.github.io/Tip, john0ogletree.github.io/media, and the single-image picture repos.
+- The policy covers john0ogletree.github.io/Link-in-bio and its sites, including john0ogletree.github.io/calc, john0ogletree.github.io/check, john0ogletree.github.io/resume, john0ogletree.github.io/review, john0ogletree.github.io/search, john0ogletree.github.io/updates, john0ogletree.github.io/midnight, john0ogletree.github.io/minesweeper, john0ogletree.github.io/snake, john0ogletree.github.io/2048, and john0ogletree.github.io/privacy. It also covers the files these sites load from john0ogletree.github.io/css, john0ogletree.github.io/banner, john0ogletree.github.io/Tip, john0ogletree.github.io/media, and the single-image picture repos.
 - The sites set no cookies, use no analytics, and run no trackers.
 - Files and picture links on john0ogletree.github.io/check are handled in your browser. They are not uploaded to me.
 - The search page at john0ogletree.github.io/search searches the catalog in your browser. It keeps the catalog in the service worker's saved copy for offline use.
-- The footer theme switch can save a theme choice in local storage under `jao-theme`. The banner can save a hide choice in local storage. The Minesweeper page can save best times in local storage under `jao-minesweeper-best`. The Snake page can save a best score for each speed in local storage under `jao-snake-best-slow`, `jao-snake-best` (Normal), and `jao-snake-best-fast`. Service workers keep copies of pages, the shared and page style sheets, and the shared helper script for offline use.
+- The footer theme switch can save a theme choice in local storage under `jao-theme`. The banner can save a hide choice in local storage. The Minesweeper page can save best times in local storage under `jao-minesweeper-best`. The Snake page can save a best score for each speed in local storage under `jao-snake-best-slow`, `jao-snake-best` (Normal), and `jao-snake-best-fast`. The 2048 page can save a best score in local storage under `jao-2048-best`. Service workers keep copies of pages, the shared and page style sheets, and the shared helper script for offline use.
 - The tip dialog opens payment providers on their own sites. I do not receive card or bank details.
 - GitHub Pages keeps the files online and handles its own server logs under GitHub's privacy statement.
 
@@ -63,6 +63,6 @@ This is `og.png` in the `privacy-og` repo, 1200 × 630. It is the picture that o
 ## Files
 
 `index.html`, `sw.js`, `manifest.webmanifest`, and `404.html`.
-The saved copy in the service worker is named `privacy-page-v45`. Change that name when the page changes in a way the old copy must not keep.
+The saved copy in the service worker is named `privacy-page-v48`. Change that name when the page changes in a way the old copy must not keep.
 
 The site has no build step, no ready-made code packages, and no server.

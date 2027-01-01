@@ -4,6 +4,10 @@ Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, 
 
 ## 2026-12-31
 
+### 22:20 ET
+
+- Add 2048 to the sites the policy covers, name the 2048 best-score key `jao-2048-best` in the policy and README, and bump the saved copy to `privacy-page-v48`.
+
 ### 22:00 ET
 
 - Name the Snake best-score keys `jao-snake-best-slow`, `jao-snake-best` (Normal), and `jao-snake-best-fast` in the policy and README, and bump the saved copy to `privacy-page-v47`.
