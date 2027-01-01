@@ -2,6 +2,12 @@
 
 Notable changes to privacy.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2027-01-01
+
+### 00:50 ET
+
+- Remove Chime from the payment methods in the policy and from the tip card, update the Last updated date to 1 January 2027, and bump the saved copy to `privacy-page-v49`.
+
 ## 2026-12-31
 
 ### 22:20 ET
