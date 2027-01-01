@@ -27,7 +27,7 @@ In short: the sites set no cookies, use no analytics, and run no trackers. These
 - The sites set no cookies, use no analytics, and run no trackers.
 - Files and picture links on john0ogletree.github.io/check are handled in your browser. They are not uploaded to me.
 - The search page at john0ogletree.github.io/search searches the catalog in your browser. It keeps the catalog in the service worker's saved copy for offline use.
-- The footer theme switch can save a theme choice in local storage under `jao-theme`. The banner can save a hide choice in local storage. The Minesweeper page can save best times in local storage under `jao-minesweeper-best`. The Snake page can save a best score in local storage under `jao-snake-best`. Service workers keep copies of pages, the shared and page style sheets, and the shared helper script for offline use.
+- The footer theme switch can save a theme choice in local storage under `jao-theme`. The banner can save a hide choice in local storage. The Minesweeper page can save best times in local storage under `jao-minesweeper-best`. The Snake page can save a best score for each speed in local storage under `jao-snake-best-slow`, `jao-snake-best` (Normal), and `jao-snake-best-fast`. Service workers keep copies of pages, the shared and page style sheets, and the shared helper script for offline use.
 - The tip dialog opens payment providers on their own sites. I do not receive card or bank details.
 - GitHub Pages keeps the files online and handles its own server logs under GitHub's privacy statement.
 
